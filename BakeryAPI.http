@@ -1,0 +1,59 @@
+POST http://localhost:5254/api/products
+Content-Type: application/json
+
+{
+  "productName": "Bröd",
+  "price": 25,
+  "weight": 0.5,
+  "packageSize": 1,
+  "expirationDate": "2025-12-01",
+  "productionDate": "2025-11-01"
+}
+
+###
+
+POST http://localhost:5254/api/customers
+Content-Type: application/json
+
+{
+  "storeName": "ICA Maxi",
+  "phone": "0701234567",
+  "email": "ica@test.se",
+  "contactPerson": "Anna",
+  "deliveryAddress": "Stockholm",
+  "invoiceAddress": "Stockholm"
+}
+
+###
+
+POST http://localhost:5254/api/orders
+Content-Type: application/json
+
+{
+  "orderNumber": "1001",
+  "orderDate": "2025-01-01",
+  "customerId": 1,
+  "productId": 1,
+  "quantity": 2,
+  "price": 25
+}
+
+###
+
+GET http://localhost:5254/api/products
+
+###
+
+GET http://localhost:5254/api/customers
+
+###
+
+GET http://localhost:5254/api/orders
+
+###
+
+GET http://localhost:5254/api/orders/search?orderNumber=1001
+
+###
+
+GET http://localhost:5254/api/orders/date?date=2025-01-01
